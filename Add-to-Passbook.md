@@ -1,4 +1,3 @@
-#Add to Passbook
 A user can add a pass to passbook using two different methods.
 
 1. By being redirected to your passkit loading page
