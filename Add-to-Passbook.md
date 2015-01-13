@@ -13,4 +13,6 @@ The second method is a bit more work to implement, as you likely want your user 
 
 
 ###I get an a message that says "Unable to Download" when I try to add my pass!
-This could either be a certificate issue, a mime-type issue with your server, or you may be trying to load the passkit loading page within an instance of UIWebView. If you are trying to add the pass from a home screen webapp, you need to open the passkit loading page in Safari. Alternatively the issue could be that your QR reading app is trying to use an embedded version of Safari (UIWebView) to load the page - which, unfortunately, does not work.
+This could either be a certificate issue, a mime-type issue with your server, or you may be trying to open the passkit loading page within an instance of UIWebView.
+
+If you are trying to add the pass from a home screen webapp, you need to open the passkit loading page in Safari. Alternatively the issue could be that your QR reading app is trying to use an embedded version of Safari (UIWebView) to load the page - which, unfortunately, does not work.
